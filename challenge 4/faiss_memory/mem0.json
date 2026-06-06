@@ -1,0 +1,56 @@
+{
+  "docstore": {
+    "a5f72cc5-25cf-435e-a5dd-12f59cfa0f0e": {
+      "user_id": "user_001",
+      "data": "Janarth mentioned their name is Janarth",
+      "text_lemmatized": "janarth mention janarth",
+      "hash": "1a08ddf5c0fe8e4b9fcb6944e68b86d9",
+      "created_at": "2026-06-06T08:02:04.597063+00:00",
+      "updated_at": "2026-06-06T08:02:04.597063+00:00",
+      "attributed_to": "user"
+    },
+    "39d0f11f-d649-4e1c-b39a-2a084eb73792": {
+      "user_id": "user_001",
+      "data": "Janarth was born in 2007",
+      "text_lemmatized": "janarth bear 2007",
+      "hash": "659b4adfeeb9e5f782d2300c7df5bb80",
+      "created_at": "2026-06-06T08:04:00.648055+00:00",
+      "updated_at": "2026-06-06T08:04:00.648055+00:00",
+      "attributed_to": "user"
+    },
+    "aa8f60bb-1df9-4ad2-9cf1-5b155fd1b2a2": {
+      "user_id": "user_001",
+      "data": "Janarth is 19 years old",
+      "text_lemmatized": "janarth 19 year old",
+      "hash": "66eed78a5306c5fa2362473f1c751c6a",
+      "created_at": "2026-06-06T08:04:00.655836+00:00",
+      "updated_at": "2026-06-06T08:04:00.655836+00:00",
+      "attributed_to": "assistant"
+    },
+    "b5286d74-dba7-4dca-a81e-6233eaf5abf1": {
+      "user_id": "user_001",
+      "data": "Janarth asked about the weather in Mumbai",
+      "text_lemmatized": "janarth ask weather mumbai",
+      "hash": "ef8c9882b795e75198e1688ef42e324f",
+      "created_at": "2026-06-06T08:05:48.971205+00:00",
+      "updated_at": "2026-06-06T08:05:48.971205+00:00",
+      "attributed_to": "user"
+    },
+    "3220b0c4-4b4a-4080-8b8d-658c7572b2b2": {
+      "user_id": "user_001",
+      "data": "Assistant provided information about the current weather in Mumbai",
+      "text_lemmatized": "assistant provide information current weather mumbai",
+      "hash": "f443e97aeff5dc40b09b4b5dfb2ce57d",
+      "created_at": "2026-06-06T08:05:48.977497+00:00",
+      "updated_at": "2026-06-06T08:05:48.977497+00:00",
+      "attributed_to": "assistant"
+    }
+  },
+  "index_to_id": {
+    "0": "a5f72cc5-25cf-435e-a5dd-12f59cfa0f0e",
+    "1": "39d0f11f-d649-4e1c-b39a-2a084eb73792",
+    "2": "aa8f60bb-1df9-4ad2-9cf1-5b155fd1b2a2",
+    "3": "b5286d74-dba7-4dca-a81e-6233eaf5abf1",
+    "4": "3220b0c4-4b4a-4080-8b8d-658c7572b2b2"
+  }
+}

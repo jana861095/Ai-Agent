@@ -1,0 +1,17 @@
+{
+  "docstore": {
+    "c10872c8-799b-4112-8df0-95c157d6bb2f": {
+      "data": "Janarth",
+      "entity_type": "PROPER",
+      "linked_memory_ids": [
+        "3220b0c4-4b4a-4080-8b8d-658c7572b2b2",
+        "a5f72cc5-25cf-435e-a5dd-12f59cfa0f0e",
+        "b5286d74-dba7-4dca-a81e-6233eaf5abf1"
+      ],
+      "user_id": "user_001"
+    }
+  },
+  "index_to_id": {
+    "0": "c10872c8-799b-4112-8df0-95c157d6bb2f"
+  }
+}
